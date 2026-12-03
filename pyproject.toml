@@ -29,7 +29,7 @@ Source = "https://github.com/smart-on-fhir/cumulus-library-catalog"
 
 
 [build-system]
-requires = ["flit_core >=3.4,<4"]
+requires = ["flit_core >=3.4,<5"]
 build-backend = "flit_core.buildapi"
 
 [project.optional-dependencies]
