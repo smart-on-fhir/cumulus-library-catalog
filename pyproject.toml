@@ -36,7 +36,7 @@ build-backend = "flit_core.buildapi"
 dev = [
     "ruff < 0.13",
     "pylint",
-    "sqlfluff > 3, <4" 
+    "sqlfluff > 3, < 5" 
 ]
 test = [
     "pytest",
